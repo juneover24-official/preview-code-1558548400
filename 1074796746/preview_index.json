@@ -1,0 +1,25 @@
+{
+  "qq_number": "1558548400",
+  "group_number": "1074796746",
+  "updated_at": "2026-04-22T16:19:15.419199",
+  "skins": [
+    {
+      "name": "雪天小猫",
+      "file": "打算做小猫4.bds",
+      "thumb": "打算做小猫4.bds_py_26_light_thumb.png",
+      "full": "打算做小猫4.bds_py_26_light.png"
+    },
+    {
+      "name": "落落专属秦彻",
+      "file": "落落专属.bds",
+      "thumb": "落落专属.bds_py_26_light_thumb.png",
+      "full": "落落专属.bds_py_26_light.png"
+    },
+    {
+      "name": "我脾气很好音效一",
+      "file": "我脾气很好.bds",
+      "thumb": "我脾气很好.bds_py_26_light_thumb.png",
+      "full": "我脾气很好.bds_py_26_light.png"
+    }
+  ]
+}
